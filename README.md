@@ -10,7 +10,7 @@
 ---
 
 ## 🔄Bootloader 
-🌀 [**OpenCore** 1.0.5](https://github.com/acidanthera/OpenCorePkg/releases)  
+🌀 [**OpenCore** 1.0.8](https://github.com/acidanthera/OpenCorePkg/releases)  
 🚀 [**ReFind** :](https://www.rodsbooks.com/refind/)  
 ![reFind boot Manager](https://github.com/GUNNERSx/Dell-Precision5520-hackintosh/blob/main/VENTURA%20OC%201.05/reFindBootManager.webp)  
 
