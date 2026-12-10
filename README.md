@@ -23,7 +23,7 @@
 
 ## ⚙️ Configuration  
 
-| 💻 **Model**      | **MacBook Pro 2017 – 14,3** | 🧩 **Version**       | Ventura 13.6.4        |
+| 💻 **Model**      | **MacBook Pro 2017 – 14,3** | 🧩 **Version**       |  Tahoe 26.7.xx          |
 |------------------|------------------------------|----------------------|------------------------|
 | 🧠 Processor      | Intel Core i7-7820HQ         | 🎨 Graphics           | Intel UHD 630          |
 | 🧵 Memory         | 16GB x2                      | 💾 Storage            | Samsung SSD 970 EVO    |
