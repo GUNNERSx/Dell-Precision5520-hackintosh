@@ -12,7 +12,7 @@
 
 ## 🔄 Bootloader & Triple Boot
 
-- **OpenCore:** `1.0.8` — [Releases](https://github.com/acidanthera/OpenCorePkg/releases)
+- **OpenCore:** `1.0.8` [Releases](https://github.com/acidanthera/OpenCorePkg/releases)
 - **rEFInd:** [Official Website](https://www.rodsbooks.com/refind/)
 
 ![rEFInd Boot Manager](https://github.com/GUNNERSx/Dell-Precision5520-hackintosh/blob/main/VENTURA%20OC%201.05/reFindBootManager.webp)
@@ -26,14 +26,15 @@
 
 ## ⚙️ Configuration
 
-| Component | Details | Component | Details |
+| Composant | Détails | Composant | Détails |
 | :--- | :--- | :--- | :--- |
-| 💻 **SMBIOS Model** | MacBook Pro 2019 (16,4) | 🧩 **macOS Version** | Tahoe `26.7.xx` |
-| 🧠 **Processor** | Intel Core i7-7820HQ | 🎨 **Graphics** | Intel UHD 630 |
-| 🧵 **Memory** | 16GB x2 | 💾 **Storage** | Samsung SSD 970 EVO |
-| 🖥️ **Motherboard** | Dell | 🧬 **BIOS Revision** | Dell BIOS |
-| 🌐 **Network** | Intel AC 8265 | 🔊 **Audio** | Realtek (Layout `42`) |
-| 📺 **Display** | Dell LCD | 🖼️ **Monitor** | Integrated LCD |
+|  **SMBIOS** | MacBook Pro 2019 (`16,4`) |  **macOS** | Tahoe `26.7.xx` |
+| 🧠 **Processeur** | Intel Core i7-7820HQ (Kaby Lake-H, 4 cœurs) | 🎨 **iGPU** | Intel HD Graphics 630 (`8086-591B`) |
+| 🧵 **Mémoire** | 16GB x2 | 🎮 **dGPU** | NVIDIA Quadro M1200 (`10DE-13B6`, Maxwell) |
+| 🖥️ **Carte mère** | Dell Precision 5520 (Chipset `CM238`) | 💾 **Stockage** | Samsung SSD 970 EVO 500GB (`144D-A808`) |
+| 🧬 **BIOS** | `1.40.0` (UEFI, Secure Boot désactivé) | 📺 **Écran** | `SHP1453` — `1920x1080` (Interne, HD 630) |
+| 🌐 **Wi-Fi** | Intel Dual Band Wireless-AC 8265 (`8086-24FD`) | 📡 **Bluetooth** | Intel Wireless Bluetooth (`8087-0A2B`) |
+| 🔊 **Audio** | Realtek (Layout `16`) / Intel HDMI (`8086-280B`) | 💳 **Lecteur SD** | Realtek PCIe CardReader (`10EC-525A`) |
 
 ---
 
@@ -41,15 +42,15 @@
 
 | Component | Status & Notes |
 | :--- | :--- |
-| 🎮 **GPU** | Intel UHD Graphics 630 — Fully functional ✅ |
-| 📶 **Wi-Fi** | Intel AC 8265 via `ForbiddenItlwm` — Native support ✅ |
-| 📡 **Bluetooth** | [IntelBluetoothFirmware](https://github.com/lshbluesky/IntelBluetoothFirmware) — Stable ✅ |
-| 🔊 **Audio** | Speakers & Microphone — Working properly ✅ |
-| 🖱️ **Input Devices** | Keyboard & Mouse — Responsive ✅ |
-| 🔌 **USB Ports** | All ports mapped and functioning ✅ ([USBToolBox](https://github.com/USBToolBox/tool)) |
-| 🌙 **Sleep / Wake** | Works reliably ✅ |
-| 🔆 **Brightness Keys** | Brightness controls work as expected ✅ |
-| 🛞 **Trackpad** | Lag fixed — Smooth operation ✅ |
+| 🎮 **GPU** | Intel UHD Graphics 630 — Fully functional |
+| 📶 **Wi-Fi** | Intel AC 8265 via `ForbiddenItlwm` — Native support |
+| 📡 **Bluetooth** | [IntelBluetoothFirmware](https://github.com/lshbluesky/IntelBluetoothFirmware) — Stable |
+| 🔊 **Audio** | Speakers & Microphone — Working properly |
+| 🖱️ **Input Devices** | Keyboard & Mouse — Responsive |
+| 🔌 **USB Ports** | All ports mapped and functioning ([USBToolBox](https://github.com/USBToolBox/tool)) |
+| 🌙 **Sleep / Wake** | Works reliably |
+| 🔆 **Brightness Keys** | Brightness controls work as expected |
+| 🛞 **Trackpad** | Lag fixed — Smooth operation |
 
 ---
 
@@ -71,3 +72,4 @@ Recommended tools:
 ---
 
 *Feel free to fork, contribute, or open an issue on GitHub. This repository is shared to help Hackintosh users get the most out of their Dell Precision 5520.*
+```[cite: 1, 2]
